@@ -7,3 +7,7 @@ data/
 runs/
 *.log
 .DS_Store
+
+# private, never pushed
+CLAUDE.md
+notes/
